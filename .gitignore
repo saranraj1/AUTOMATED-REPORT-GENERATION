@@ -1,0 +1,11 @@
+# Enviroment variables
+.env
+# Python cache
+__pycache__/
+*.py[cod]
+# Datasets
+data/
+# Logs
+logs/
+# Notebook checkpoints
+.ipynb_checkpoints/
