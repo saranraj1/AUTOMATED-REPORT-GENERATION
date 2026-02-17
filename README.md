@@ -26,4 +26,6 @@ An automated system to generate PDF reports from weather data. This project foll
 - `reports/`: Generated reports and figures.
 - `notebooks/`: Jupyter notebooks for experimentation.
 
+  [Sample-Report.pdf](https://github.com/user-attachments/files/25356721/Sample-Report.pdf)
+
 
